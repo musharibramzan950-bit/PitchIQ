@@ -1,0 +1,632 @@
+@media (min-width: 1100px) and (max-height: 820px) {
+  .header-inner {
+    height: 66px;
+  }
+  .title-row {
+    margin: 26px 0 19px;
+  }
+  .stadium {
+    height: 278px;
+  }
+  .panel-row {
+    margin: 9px 0 19px;
+    height: 54px;
+  }
+  .probability,
+  .score {
+    min-height: 202px;
+  }
+}
+@media (max-width: 1080px) {
+  .container {
+    width: 93%;
+  }
+  nav {
+    gap: 24px;
+  }
+  .status {
+    gap: 13px;
+  }
+  .status span {
+    padding-right: 13px;
+  }
+  .stadium {
+    padding-inline: 6%;
+  }
+  .card {
+    padding: 21px;
+  }
+  .outcome span {
+    font-size: 13px;
+  }
+  .scoreline {
+    margin-inline: 0;
+  }
+  .scoreline strong {
+    gap: 13px;
+    font-size: 43px;
+  }
+  .overview {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 16px;
+  }
+  .lab .overview,
+  .matrix-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .match-row > span {
+    position: static;
+    display: block;
+    transform: none;
+    text-align: center;
+    margin-bottom: 11px;
+  }
+  .metrics {
+    gap: 12px;
+  }
+  .metrics .card {
+    padding: 17px;
+  }
+}
+@media (max-width: 910px) {
+  .status span {
+    display: none;
+  }
+  .header-inner {
+    height: 66px;
+  }
+  .logo span {
+    font-size: 22px;
+  }
+  .logo img {
+    width: 39px;
+  }
+  .team button {
+    max-width: 90%;
+  }
+  .team .crest {
+    width: 82px;
+    height: 82px;
+  }
+  .club-name,
+  .club-name.long {
+    font-size: 19px;
+    letter-spacing: -0.55px;
+  }
+  .primary.simulate {
+    min-width: 155px;
+    padding: 0 16px;
+    font-size: 13px;
+  }
+  .stadium {
+    padding-inline: 4%;
+    height: 255px;
+  }
+  .tabs {
+    gap: 19px;
+  }
+  .tools {
+    gap: 14px;
+  }
+  .overview {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  }
+  .card {
+    padding: 19px;
+  }
+  .outcome strong {
+    font-size: 29px;
+  }
+  .outcome span {
+    font-size: 12px;
+  }
+  .outcome i {
+    display: none;
+  }
+  .scoreline .crest {
+    width: 54px;
+    height: 54px;
+  }
+  .scoreline strong {
+    line-height: 54px;
+    gap: 9px;
+  }
+  .scoreline span.chance {
+    font-size: 11px;
+  }
+  .score,
+  .probability {
+    min-height: 185px;
+  }
+  .probability {
+    padding-bottom: 24px;
+  }
+  .outcomes {
+    margin: 20px 0 18px;
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .outcome {
+    min-width: 0;
+  }
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lab .overview,
+  .matrix-layout,
+  .saved-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 11px;
+  }
+  .status span {
+    display: flex;
+  }
+  nav {
+    height: 44px;
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+    margin-top: 5px;
+  }
+  nav a {
+    font-size: 13px;
+    gap: 6px;
+  }
+  .title-row {
+    margin: 24px 0 17px;
+  }
+  h1 {
+    font-size: 26px;
+    letter-spacing: -1px;
+  }
+  .actions {
+    gap: 7px;
+  }
+  .secondary,
+  .secondary.icon {
+    height: 37px;
+  }
+  .secondary.icon {
+    width: 37px;
+  }
+  .league-button {
+    padding: 0 10px;
+    font-size: 12px;
+    gap: 7px;
+  }
+  .league-button svg {
+    margin-left: 0;
+  }
+  .stadium {
+    padding-inline: 2%;
+    grid-template-columns: minmax(0, 1fr) 24% minmax(0, 1fr);
+  }
+  .club-name,
+  .club-name.long {
+    font-size: 17px;
+  }
+  .club-name svg {
+    left: calc(100% + 3px);
+    width: 15px;
+  }
+  .team .crest {
+    width: 77px;
+    height: 77px;
+  }
+  .vs {
+    font-size: 45px;
+    gap: 8px;
+  }
+  .primary.simulate {
+    min-width: 0;
+    font-size: 12px;
+    padding: 0 12px;
+    gap: 6px;
+    min-height: 40px;
+  }
+  .tabs {
+    gap: 16px;
+  }
+  .tabs button {
+    font-size: 13px;
+  }
+  .tools button span {
+    display: none;
+  }
+  .panel-row {
+    height: 53px;
+    margin: 6px 0 16px;
+  }
+  .overview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .outcome i {
+    display: block;
+  }
+  .outcome span {
+    font-size: 13px;
+  }
+  .outcome strong {
+    font-size: 32px;
+  }
+  .scoreline strong {
+    font-size: 44px;
+    gap: 16px;
+  }
+  .sim .scoreline strong {
+    font-size: 30px;
+  }
+  .card {
+    padding: 21px;
+  }
+  .grid button {
+    height: 38px;
+    font-size: 12px;
+  }
+  .comparison h2 {
+    font-size: 16px;
+  }
+  .row select {
+    max-width: 40%;
+  }
+  .rivals span {
+    font-size: 14px;
+  }
+  .legend {
+    gap: 13px;
+  }
+  .plot-body svg {
+    height: 155px;
+  }
+  .ticks {
+    height: 148px;
+  }
+  footer {
+    font-size: 11px;
+  }
+}
+@media (max-width: 590px) {
+  .container {
+    width: calc(100% - 32px);
+  }
+  .title-row {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .title-row:has(.actions) {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .title-row > .actions {
+    width: 100%;
+    gap: 8px;
+  }
+  .league-picker {
+    flex: 1;
+  }
+  .league-button {
+    justify-content: flex-start;
+    width: 100%;
+    font-size: 13px;
+    padding: 0 12px;
+    gap: 10px;
+  }
+  .league-button svg {
+    margin-left: auto;
+  }
+  .menu {
+    left: 0;
+  }
+  .stadium {
+    height: 290px;
+    padding: 0 6px 60px;
+    grid-template-columns: minmax(0, 1fr) 14% minmax(0, 1fr);
+    border-radius: 15px;
+  }
+  .team-label {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+  }
+  .team .crest {
+    width: 72px;
+    height: 72px;
+  }
+  .team button {
+    max-width: 100%;
+    gap: 9px;
+    margin: 12px 0 10px;
+  }
+  .club-name,
+  .club-name.long {
+    display: block;
+    max-width: 135px;
+    line-height: 19px;
+    min-height: 38px;
+    align-content: center;
+    font-size: 16px;
+    letter-spacing: -0.45px;
+  }
+  .club-name svg {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 3px;
+    position: static;
+    width: 13px;
+    height: 16px;
+  }
+  .result {
+    width: 19px;
+    height: 19px;
+    font-size: 10px;
+  }
+  .form {
+    gap: 4px;
+  }
+  .versus {
+    position: static;
+    padding: 0 0 11px;
+  }
+  .vs {
+    font-size: 39px;
+  }
+  .vs:before,
+  .vs:after {
+    display: none;
+  }
+  .swap {
+    margin: 17px 0 0;
+    height: 33px;
+    width: 33px;
+  }
+  .swap svg {
+    width: 16px;
+  }
+  .primary.simulate {
+    position: absolute;
+    bottom: 19px;
+    left: 50%;
+    translate: -50% 0;
+    padding: 0 24px;
+    font-size: 13px;
+    gap: 8px;
+  }
+  .neutral {
+    top: 10px;
+    font-size: 8px;
+    letter-spacing: 0.65px;
+  }
+  .panel-row {
+    position: relative;
+    padding-right: 64px;
+  }
+  .tools {
+    position: absolute;
+    right: 0;
+    width: 59px;
+    justify-content: flex-end;
+    box-shadow: -10px 0 12px -6px var(--bg);
+  }
+  .tabs {
+    width: 100%;
+    justify-content: space-between;
+    gap: 7px;
+    padding-right: 8px;
+  }
+  .tabs button span {
+    display: none;
+  }
+  .tabs button span + span {
+    display: inline;
+  }
+  .driver {
+    gap: 7px;
+    font-size: 11px;
+  }
+  .tabs button[aria-pressed='true']:after {
+    bottom: 0;
+  }
+  .overview,
+  .lab {
+    gap: 14px;
+  }
+  .card {
+    padding: 18px;
+    border-radius: 14px;
+  }
+  .outcome span {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .outcome strong {
+    font-size: clamp(23px, 7.15vw, 32px);
+    letter-spacing: -1.1px;
+  }
+  .outcome i {
+    display: none;
+  }
+  .outcomes {
+    margin: 21px 0 15px;
+  }
+  .segments {
+    height: 10px;
+    gap: 3px;
+  }
+  .score,
+  .probability {
+    min-height: 0;
+  }
+  .scoreline {
+    margin: 18px 0 4px;
+  }
+  .scoreline strong {
+    font-size: 40px;
+    gap: 11px;
+  }
+  .scoreline > div > span,
+  .scoreline em {
+    font-size: 12px;
+  }
+  h2 {
+    font-size: 16px;
+    gap: 8px;
+    letter-spacing: -0.4px;
+  }
+  h2 > svg {
+    height: 19px;
+    width: 19px;
+  }
+  .metrics strong {
+    font-size: 26px;
+  }
+  .metrics h3 {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .metrics h3 svg {
+    width: 15px;
+  }
+  .lab .metrics p {
+    font-size: 11px;
+  }
+  .metrics .card {
+    padding: 14px;
+  }
+  footer {
+    flex-direction: column;
+    gap: 7px;
+  }
+  .pair {
+    gap: 10px;
+  }
+  .pair span {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .pair b {
+    padding: 6px 9px;
+  }
+  .pair .crest {
+    width: 25px;
+    height: 25px;
+  }
+  .h2h {
+    font-size: 12px;
+  }
+  .grid {
+    grid-template-columns: 15px repeat(7, minmax(0, 1fr));
+    gap: 3px;
+  }
+  .grid button {
+    font-size: 10px;
+    height: 32px;
+    border-radius: 4px;
+  }
+  .rivals span {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .rivals span:last-child {
+    text-align: right;
+  }
+  .stat .row {
+    font-size: 12px;
+  }
+  .stat b {
+    font-size: 13px;
+  }
+  .row select {
+    font-size: 11px;
+    padding: 0 5px;
+  }
+  .modal-content {
+    padding: 18px;
+  }
+  .status span {
+    font-size: 11px;
+  }
+  .sim .scoreline {
+    margin: 15px 0 0;
+  }
+  .sim .scoreline .crest {
+    width: 44px;
+    height: 44px;
+  }
+  .sim .scoreline strong {
+    font-size: 24px;
+  }
+  .sim .scoreline b {
+    font-size: 11px;
+  }
+  .sim-controls button {
+    padding-inline: 14px;
+  }
+}
+@media (max-width: 445px) {
+  nav a {
+    font-size: 12px;
+    gap: 5px;
+  }
+  nav svg {
+    display: none;
+  }
+  .club-name,
+  .club-name.long {
+    font-size: 15px;
+    max-width: 134px;
+  }
+  .team .crest {
+    width: 67px;
+    height: 67px;
+  }
+  .scoreline span.chance {
+    white-space: nowrap;
+  }
+  .trend .legend em {
+    display: none;
+  }
+  .grid button {
+    font-size: 9px;
+  }
+  .comparison .row h2 svg {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .container {
+    width: calc(100% - 22px);
+  }
+  .card {
+    padding: 14px;
+  }
+  .status span {
+    display: none;
+  }
+  .club-name,
+  .club-name.long {
+    max-width: 115px;
+    font-size: 13px;
+  }
+  .tabs button {
+    font-size: 11px;
+  }
+  .legend {
+    gap: 10px;
+  }
+  .sim-controls button {
+    padding-inline: 10px;
+  }
+  .grid button {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

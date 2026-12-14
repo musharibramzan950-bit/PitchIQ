@@ -1,0 +1,9 @@
+# Stadium artwork
+
+Generated with the built-in image generator for PitchIQ. The original is `artwork/stadium.png` and the browser uses `frontend/public/stadium.jpg`.
+
+## Final prompt
+
+Use case: photorealistic-natural
+Asset type: extra wide 3:1 panoramic photographic backdrop for a premium European football match prediction interface.
+Produce ONLY a photoreal cinematic photograph of a packed European soccer stadium at night under bright floodlights. Symmetrical super wide-angle panorama, from just above pitch level looking straight across the pitch at the opposite grandstand centered exactly at the halfway line. The middle half of the image horizontally needs to be very dark, with deep dark blue charcoal night sky. On the far left and far right edges, dramatic bright cool white banks of individual floodlights in long slightly curved diagonal rows running from the upper outside corners toward the middle distance; atmospheric illuminated mist and subtle volumetric rays around the lamps. Dark stands filled with thousands of softly detailed fans and tiny scattered pinpricks of white lights. The vibrant deep emerald green striped grass pitch occupies the bottom quarter of the image with white halfway line leading from bottom center to horizon and some center circle visible. Exceptionally realistic, moody high contrast, atmospheric, rich blacks, restrained cool slate blue and teal tones, crisp tiny details at the edges and plenty of dark negative space in the center. Keep the lights around 27% from the top and the edge of the grass around 70% from the top, composing for a further wide crop. No players or people on the pitch, no ball, no flags, no team branding, no text, no advertising or typography or graphics, no UI, no watermarks, no big screens. Ultra-wide landscape aspect ratio 3:1.

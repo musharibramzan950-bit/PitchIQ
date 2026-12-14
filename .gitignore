@@ -1,0 +1,17 @@
+.cache/
+.ruff_cache/
+.venv/
+__pycache__/
+*.pyc
+*.sqlite3
+frontend/node_modules/
+runtime/
+PitchIQ-Windows.zip
+PitchIQ-GitHub.zip
+output/
+tmp/
+*.db
+*.sqlite
+.env
+.env.*
+!.env.example
